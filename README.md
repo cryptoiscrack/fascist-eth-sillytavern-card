@@ -3,7 +3,6 @@
 <img src="card.png" alt="Fascist — character card" width="340">
 
 
-<img src="card.png" alt="Fascist — SillyTavern character card" width="320">
 
 Fascist.eth (fascist.eth, main X account @atrois7; also @0xfascistx0), the woman Bitcoin Obama calls his sister and then his wife; namesake of $FOF, maker of viral Bitcoin Obama videos, and a 2026 regular on Duel.com's live blackjack stream.
 
